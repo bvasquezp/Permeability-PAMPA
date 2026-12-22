@@ -1,3 +1,5 @@
+> **Repositorio archivado.** Es la primera versión del proyecto. La versión actual, con tesis, métricas y manual de reproducibilidad, está en [Permeability-PAMPA-ML](https://github.com/bvasquezp/Permeability-PAMPA-ML).
+
 # Permeability-PAMPA
 Algoritmos de prediccion de la permeabilidad en PAMPA con tecnicas de machine learning y XAI
 
